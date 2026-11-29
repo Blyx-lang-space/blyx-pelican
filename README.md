@@ -6,6 +6,9 @@ Compare per-request aligned I/O with coalesced unaligned reads for a sorted trac
 
 Merging requests saves seeks but can read unused gap bytes. Report each cost explicitly before changing a storage access pattern. [POSIX, pread and pwrite offsets](https://pubs.opengroup.org/onlinepubs/9799919799/functions/pread.html)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-pelican](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-pelican.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-pelican)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-pelican** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-pelican-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/pelican#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-pelican-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-pelican-starter-0.1.0.zip)
