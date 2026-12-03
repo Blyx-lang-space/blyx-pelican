@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(pelican_batch_header());
+    println!(pelican_batch_record("0,5,20\t4,3,2\t1.0\t8.0"));
+    println!(pelican_batch_record("[]\t[]\t0.0\t4.0"));
+}
