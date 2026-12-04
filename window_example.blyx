@@ -1,0 +1,11 @@
+use std::cli;
+use std::text;
+use window;
+use batch;
+
+fn main() {
+    let binding = pelican_bind_columns("trace_id\tblock\tgap\tlengths\tstarts");
+    let result = pelican_bound_record(binding, "request-42\t8.0\t1.0\t4,3,2\t0,5,20");
+    println!("Bound result");
+    println!(result);
+}
